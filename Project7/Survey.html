@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backyard Birds of Utah - Survey</title>
+    <link rel="stylesheet" href="mystyles.css">
+    <script src="myscripts.js"></script>
+</head>
+<body onload="preloadImages()">
+    <header>
+        <a href="Home.html"
+           onmouseover="document.getElementById('logo').src='Images/BackyardBirdLogo2.jpg';"
+           onmouseout="document.getElementById('logo').src='Images/BackyardBirdLogo.jpg';"
+           onfocus="document.getElementById('logo').src='Images/BackyardBirdLogo2.jpg';"
+           onblur="document.getElementById('logo').src='Images/BackyardBirdLogo.jpg';">
+            <img id="logo" src="Images/BackyardBirdLogo.jpg" alt="Utah Backyard Birds logo" width="140" height="160">
+        </a>
+        <img class="banner" src="Images/BackyardBirdBanner.jpg" alt="Utah Backyard Birds" width="484" height="125">
+        <nav aria-label="Main navigation">
+            <a href="Home.html">Home</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Tributes.html">Tributes</a>
+            <a href="Survey.html">Survey</a>
+            <a href="Favorites.html">Favorites</a>
+        </nav>
+    </header>
+
+    <section aria-label="Home page content">
+        <article>
+<h1>Backyard Bird Survey</h1>
+<p>Tell us about the birds you enjoy watching. This practice survey displays a confirmation on this page only; it does not send or store your answers.</p>
+<form id="birdSurvey">
+    <fieldset>
+        <legend>How often do you watch birds?</legend>
+        <label><input type="radio" name="frequency" value="daily" required> Daily</label>
+        <label><input type="radio" name="frequency" value="weekly"> Weekly</label>
+        <label><input type="radio" name="frequency" value="occasionally"> Occasionally</label>
+    </fieldset>
+    <p><label for="favoriteBird">Favorite bird:</label><br>
+    <select id="favoriteBird" name="favoriteBird" required>
+        <option value="">Choose a bird</option>
+        <option>Northern Cardinal</option>
+        <option>Great Horned Owl</option>
+        <option>California Quail</option>
+        <option>Great Blue Heron</option>
+        <option>Other</option>
+    </select></p>
+    <p><label for="comments">Comments (optional):</label><br>
+    <textarea id="comments" name="comments" rows="4"></textarea></p>
+    <button class="survey-button" type="submit">Submit Survey</button>
+    <p id="surveyResult" role="status"></p>
+</form>
+        </article>
+    </section>
+
+    <footer>
+        <p><a href="mailto:10957946@uvu.edu">Webmaster</a></p>
+        <p>This web site has been created solely for educational purposes.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backyard Birds of Utah - Favorites</title>
+    <link rel="stylesheet" href="mystyles.css">
+    <script src="myscripts.js"></script>
+</head>
+<body onload="preloadImages()">
+    <header>
+        <a href="Home.html"
+           onmouseover="document.getElementById('logo').src='Images/BackyardBirdLogo2.jpg';"
+           onmouseout="document.getElementById('logo').src='Images/BackyardBirdLogo.jpg';"
+           onfocus="document.getElementById('logo').src='Images/BackyardBirdLogo2.jpg';"
+           onblur="document.getElementById('logo').src='Images/BackyardBirdLogo.jpg';">
+            <img id="logo" src="Images/BackyardBirdLogo.jpg" alt="Utah Backyard Birds logo" width="140" height="160">
+        </a>
+        <img class="banner" src="Images/BackyardBirdBanner.jpg" alt="Utah Backyard Birds" width="484" height="125">
+        <nav aria-label="Main navigation">
+            <a href="Home.html">Home</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Tributes.html">Tributes</a>
+            <a href="Survey.html">Survey</a>
+            <a href="Favorites.html">Favorites</a>
+        </nav>
+    </header>
+
+    <section aria-label="Home page content">
+        <article>
+<h1>Favorite Backyard Birds</h1>
+<p>Here are four birds from our photo gallery. Select a photograph to view it at full size.</p>
+<div class="favorites-grid">
+    <figure><a href="Images/fullsize/image1lg.jpg"><img src="Images/thumbnails/image1sm.jpg" alt="Northern Cardinal"></a><figcaption>Northern Cardinal</figcaption></figure>
+    <figure><a href="Images/fullsize/image2lg.jpg"><img src="Images/thumbnails/image2sm.jpg" alt="Great Horned Owl"></a><figcaption>Great Horned Owl</figcaption></figure>
+    <figure><a href="Images/fullsize/image3lg.jpg"><img src="Images/thumbnails/image3sm.jpg" alt="California Quail"></a><figcaption>California Quail</figcaption></figure>
+    <figure><a href="Images/fullsize/image4lg.jpg"><img src="Images/thumbnails/image4sm.jpg" alt="Great Blue Heron"></a><figcaption>Great Blue Heron</figcaption></figure>
+</div>
+<p><a href="Home.html#thumbs">Return to the bird profiles</a></p>
+        </article>
+    </section>
+
+    <footer>
+        <p><a href="mailto:10957946@uvu.edu">Webmaster</a></p>
+        <p>This web site has been created solely for educational purposes.</p>
+    </footer>
+</body>
+</html>
