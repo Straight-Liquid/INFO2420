@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><!-- InstanceBegin template="/Templates/UtahBackyardBirds.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- InstanceBeginEditable name="doctitle" -->
+    <title>Backyard Birds of Utah: Home</title>
+    <!-- InstanceEndEditable -->
+    <link rel="stylesheet" href="mystyles.css" media="screen">
+    <link rel="stylesheet" href="print.css" media="print">
+    <script src="myscripts.js"></script>
+    <!-- InstanceBeginEditable name="head" -->
+    <!-- InstanceEndEditable -->
+</head>
+<body onload="preloadImages()">
+    <header>
+        <a href="Home.html"
+           onmouseover="rolloverLogo(true)"
+           onmouseout="rolloverLogo(false)"
+           onfocus="rolloverLogo(true)"
+           onblur="rolloverLogo(false)">
+            <img id="logo" src="Images/BackyardBirdLogo.jpg" alt="Utah Backyard Birds logo" width="140" height="160">
+        </a>
+        <img class="banner" src="Images/BackyardBirdBanner.jpg" alt="Utah Backyard Birds" width="484" height="125">
+        <nav aria-label="Main navigation">
+            <a href="Home.html">Home</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Tributes.html">Tributes</a>
+            <a href="Survey.html">Survey</a>
+            <a href="Links.html">Favorites</a>
+        </nav>
+    </header>
+    <section aria-label="Page content">
+        <article>
+            <!-- InstanceBeginEditable name="PageContent" -->
+<h1>Welcome to Backyard Birds of Utah!</h1>
+            <p>If you love birdwatching like we do, you should enjoy looking around this site. Take a look at our Bird Profiles and take the opportunity to complete our survey.</p>
+
+            <h2>Backyard Bird Profiles</h2>
+            <p>Hover over or select a bird thumbnail to view the larger image.</p>
+            <div id="thumbs">
+                <a href="Images/fullsize/image1lg.jpg" role="button" class="thumb-button active" aria-label="Show Northern Cardinal" aria-pressed="true"
+                        onmouseover="swapImage(0)" onfocus="swapImage(0)" onclick="swapImage(0); return false;" onkeydown="if (event.key === &apos; &apos;) { event.preventDefault(); swapImage(0); }">
+                    <img src="Images/thumbnails/image1sm.jpg" alt="Northern Cardinal thumbnail" width="150" height="100">
+                </a>
+                <a href="Images/fullsize/image2lg.jpg" role="button" class="thumb-button" aria-label="Show Great Horned Owl" aria-pressed="false"
+                        onmouseover="swapImage(1)" onfocus="swapImage(1)" onclick="swapImage(1); return false;" onkeydown="if (event.key === &apos; &apos;) { event.preventDefault(); swapImage(1); }">
+                    <img src="Images/thumbnails/image2sm.jpg" alt="Great Horned Owl thumbnail" width="150" height="100">
+                </a>
+                <a href="Images/fullsize/image3lg.jpg" role="button" class="thumb-button" aria-label="Show California Quail" aria-pressed="false"
+                        onmouseover="swapImage(2)" onfocus="swapImage(2)" onclick="swapImage(2); return false;" onkeydown="if (event.key === &apos; &apos;) { event.preventDefault(); swapImage(2); }">
+                    <img src="Images/thumbnails/image3sm.jpg" alt="California Quail thumbnail" width="150" height="100">
+                </a>
+                <a href="Images/fullsize/image4lg.jpg" role="button" class="thumb-button" aria-label="Show Great Blue Heron" aria-pressed="false"
+                        onmouseover="swapImage(3)" onfocus="swapImage(3)" onclick="swapImage(3); return false;" onkeydown="if (event.key === &apos; &apos;) { event.preventDefault(); swapImage(3); }">
+                    <img src="Images/thumbnails/image4sm.jpg" alt="Great Blue Heron thumbnail" width="150" height="100">
+                </a>
+            </div>
+            <div id="image">
+                <img id="theImage" src="Images/fullsize/image1lg.jpg" alt="Northern Cardinal" width="400" height="267">
+                <h3 id="bottomText" aria-live="polite">Northern Cardinal</h3>
+            </div>
+
+            <h2>Mini-Tribute: Wendy Smith</h2>
+            <div class="tribute">
+                <img src="Images/Tributes/Owl1Sm.jpg" alt="Great horned owl">
+                <p>Wow!!! Who would have thought all these birds live in Utah. I was attracted to the Birds of Utah calendar because of the great horned owl on the cover.</p>
+                <p class="more"><a href="Tributes.html#wendy-smith">more &gt;&gt;</a></p>
+            </div>
+            <!-- InstanceEndEditable -->
+        </article>
+    </section>
+    <footer>
+        <p><a href="mailto:10957946@uvu.edu">Webmaster</a> | <a href="index.html">Splash page</a></p>
+        <p>This web site has been created solely for educational purposes.</p>
+    </footer>
+</body>
+<!-- InstanceEnd --></html>
